@@ -78,11 +78,10 @@ function LoginContent() {
 
 export default function LoginPage() {
   return (
-    <div className="flex justify-center items-start min-h-screen" style={{ background: '#0a0704' }}>
-      <div
-        className="flex flex-col w-full max-w-[430px] min-h-screen p-6"
-        style={{ background: 'var(--bg)' }}
-      >
+    <div
+      className="flex flex-col w-full min-h-screen p-6"
+      style={{ background: 'var(--bg)' }}
+    >
         {/* Header */}
         <div className="text-center mb-8 mt-12">
           <p className="text-5xl mb-3">🎳</p>
@@ -100,7 +99,6 @@ export default function LoginPage() {
         <Suspense fallback={null}>
           <LoginContent />
         </Suspense>
-      </div>
     </div>
   );
 }

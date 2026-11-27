@@ -1,5 +1,5 @@
 'use client';
 
 export function StatusBar() {
-  return <div className="h-1" />;
+  return <div style={{ height: 'env(safe-area-inset-top, 0px)' }} />;
 }
