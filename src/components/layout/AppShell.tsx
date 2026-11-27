@@ -6,6 +6,7 @@ import { useAppStore } from '@/store/appStore';
 import { TopNav } from './TopNav';
 import { BottomTabBar } from './BottomTabBar';
 import { UpdateBanner } from '@/components/ui/UpdateBanner';
+import { InstallBanner } from '@/components/ui/InstallBanner';
 import { BallPickerScreen } from '@/components/screens/BallPickerScreen';
 import { OilPatternScreen } from '@/components/screens/OilPatternScreen';
 import { CoachScreen } from '@/components/screens/CoachScreen';
@@ -54,6 +55,7 @@ export function AppShell() {
       }}
     >
       <TopNav />
+      <InstallBanner />
       <main
         className="flex-1 overflow-y-auto"
         style={{ overscrollBehavior: 'contain', WebkitOverflowScrolling: 'touch' } as React.CSSProperties}
